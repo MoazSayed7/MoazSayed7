@@ -34,7 +34,7 @@ jobs:
       USER: username=${{ github.repository_owner }}
     steps:
       - name: Stats
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+        uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: stats
           options: "${{ env.USER }}&show_icons=true&count_private=true&include_all_commits=true&${{ matrix.style }}"
@@ -42,7 +42,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Top languages
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+        uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
           # Generated Flutter platform code (desktop/iOS runners) skews the chart
@@ -51,7 +51,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Pin - chat app
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+        uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: pin
           options: "${{ env.USER }}&repo=Flutter-Chat-App-Firebase-Authentication-Messaging-WhatsApp-Like&description_lines_count=2&${{ matrix.style }}"
@@ -59,7 +59,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Pin - auth screens
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+        uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: pin
           options: "${{ env.USER }}&repo=Flutter-Bloc_Cubit-Animated-Auth-Screens-Firebase-Login-SignUp-Reset-SignWithGoogle&description_lines_count=2&${{ matrix.style }}"
@@ -67,7 +67,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Pin - airtag clone
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+        uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: pin
           options: "${{ env.USER }}&repo=airtag-clone&description_lines_count=2&${{ matrix.style }}"
@@ -75,7 +75,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Pin - Rick and Morty
-        uses: stats-organization/github-readme-stats-action@v2.1.0
+        uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: pin
           options: "${{ env.USER }}&repo=FlutterRickAndMortyCubitApp&description_lines_count=2&${{ matrix.style }}"
